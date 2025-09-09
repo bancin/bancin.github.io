@@ -1,0 +1,68 @@
+{
+    "name": "education-cms",
+    "version": "1.0.0",
+    "description": "Sistem CMS berbasis Laravel 11 untuk website pendidikan dengan fitur lengkap",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "watch": "vite build --watch",
+        "hot": "vite --host",
+        "lint": "eslint resources/js --ext .js,.vue --fix",
+        "format": "prettier --write resources/js resources/css"
+    },
+    "devDependencies": {
+        "@tailwindcss/forms": "^0.5.7",
+        "@tailwindcss/typography": "^0.5.10",
+        "@vitejs/plugin-laravel": "^1.0.0",
+        "alpinejs": "^3.13.3",
+        "autoprefixer": "^10.4.16",
+        "axios": "^1.6.2",
+        "eslint": "^8.55.0",
+        "laravel-vite-plugin": "^1.0.0",
+        "postcss": "^8.4.32",
+        "prettier": "^3.1.1",
+        "tailwindcss": "^3.3.6",
+        "vite": "^5.0.8"
+    },
+    "dependencies": {
+        "@headlessui/js": "^0.0.0",
+        "@heroicons/react": "^2.0.18",
+        "chart.js": "^4.4.1",
+        "highlight.js": "^11.9.0",
+        "lodash": "^4.17.21",
+        "marked": "^11.1.1",
+        "prismjs": "^1.29.0",
+        "swiper": "^11.0.5"
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead",
+        "not ie 11"
+    ],
+    "engines": {
+        "node": ">=18.0.0",
+        "npm": ">=8.0.0"
+    },
+    "keywords": [
+        "laravel",
+        "cms",
+        "education",
+        "tailwindcss",
+        "vite",
+        "alpinejs"
+    ],
+    "author": "Bancin",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/bancin/education-cms.git"
+    },
+    "bugs": {
+        "url": "https://github.com/bancin/education-cms/issues"
+    },
+    "homepage": "https://github.com/bancin/education-cms#readme"
+}
